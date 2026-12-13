@@ -31,12 +31,6 @@ export default function Contact() {
         </svg>
       </div>
 
-      <div className="section-container contact-immersive-container">
-        <div className="contact-immersive-top">
-          <div className="contact-live-label"><i /> AVAILABLE FOR MEANINGFUL BUILDS</div>
-          <span>FIG. 06 — HUMAN × MACHINE</span>
-        </div>
-
         <div className="contact-immersive-layout">
           <div className="contact-immersive-copy">
             <p className="contact-immersive-kicker">LET&apos;S CONNECT / OPEN CHANNEL</p>
@@ -127,7 +121,6 @@ export default function Contact() {
           <span>BUILD <i>•</i> LEARN <i>•</i> CREATE</span>
           <span>END OF TRANSMISSION / 06</span>
         </footer>
-      </div>
     </section>
   );
 }

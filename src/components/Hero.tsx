@@ -61,7 +61,7 @@ export default function Hero() {
 
           <div className="hero-actions">
             <a href="#projects" className="hero-primary"><span>Explore selected work</span><b>↗</b></a>
-            <a href="/Simi%20Kumari%20Resume.pdf" target="_blank" rel="noreferrer" className="hero-secondary"><span>Read my resume</span><b>↗</b></a>
+            <a href="/Simi%20kumari%20resume.pdf" target="_blank" rel="noreferrer" className="hero-secondary"><span>Read my resume</span><b>↗</b></a>
           </div>
 
           <div className="hero-socials">
