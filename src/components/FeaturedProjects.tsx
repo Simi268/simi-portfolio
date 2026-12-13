@@ -25,7 +25,7 @@ export default function FeaturedProjects() {
         </header>
 
         <div className="projects-vertical-list">
-          {featuredProjects.map((project, index) => (
+          {featuredProjects.map((project) => (
             <article className={`project-story project-story-${project.accent}`} key={project.title}>
               <div className="project-story-visual">
                 <div className="project-story-visual-meta">
