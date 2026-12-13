@@ -36,8 +36,6 @@ export default function Hero() {
         <div className="atelier-contours" />
         <div className="atelier-crosshair atelier-crosshair-one" />
         <div className="atelier-crosshair atelier-crosshair-two" />
-        <span className="atelier-coordinate atelier-coordinate-one">31°19&apos; N / 75°34&apos; E</span>
-        <span className="atelier-coordinate atelier-coordinate-two">FIG. 01 — AUTONOMOUS SYSTEMS</span>
       </div>
 
       <div className="hero-container">
