@@ -42,7 +42,7 @@ export default function Navbar() {
         {/* Resume */}
 
         <a
-          href="/Simi_AIML.pdf"
+          href="/Simi kumari resume.pdf"
           className="resume-link"
           target="_blank"
           rel="noreferrer"

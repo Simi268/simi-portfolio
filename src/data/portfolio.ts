@@ -10,40 +10,40 @@ export type FeaturedProject = {
   github: string;
   live?: string;
 };
-import beliefgraphImage from "../assets/projects/beliefgraph.png";
+import pactelleImage from "../assets/projects/pactelle.png";
 import medintelImage from "../assets/projects/medintel.png";
-import learningCompanionImage from "../assets/projects/learning-companion.png";
+import beliefgraphImage from "../assets/projects/beliefgraph.png";
 
 export const featuredProjects: FeaturedProject[] = [
   {
     number: "01",
-    title: "BeliefGraph",
-    category: "AI Systems · Dependency Graphs · Backend",
+    title: "Pactelle",
+    category: "Agreement Intelligence · Document Workflows · Risk Monitoring",
     description:
-      "A dependency-aware recovery system for AI-agent workflows. It tracks how beliefs, conclusions, plans, and actions depend on one another so changed assumptions can trigger targeted recovery rather than a full restart.",
+      "An agreement-intelligence workspace that brings contracts, obligations, and portfolio risks into one accountable view. Pactelle helps teams review agreements, track commitments, monitor renewals, and turn evidence-led findings into action.",
     built: [
-      "Dependency graph and downstream impact analysis",
-      "Selective invalidation and recovery of affected nodes",
-      "FastAPI REST endpoints with Pydantic models",
-      "Automated tests and controlled benchmark evaluation",
+      "Agreement workspace with contract and document overview",
+      "Portfolio intelligence and open-risk findings",
+      "Obligation and action tracking",
+      "Renewal monitoring and review workflow",
     ],
-    stack: ["Python", "FastAPI", "Pydantic", "PostgreSQL", "Docker", "Pytest", "React", "TypeScript"],
-    accent: "coral",
-    image: beliefgraphImage,
-    github: "https://github.com/Simi268/belief-graph",
-    live: "https://beliefgraph-frontend.onrender.com/",
+    stack: [],
+    accent: "sage",
+    image: pactelleImage,
+    github: "https://github.com/Simi268/PACTELLE",
+    live: "https://pactelle.onrender.com",
   },
   {
     number: "02",
     title: "MedIntel AI",
     category: "Full-Stack AI · RAG · Healthcare",
     description:
-      "A healthcare intelligence application combining medical document processing, retrieval-augmented generation, conversational AI, and backend services.",
+      "An AI-powered healthcare application for symptom conversations, medical-report analysis, medication-safety checks, and health utilities in one interface.",
     built: [
-      "Medical report interpretation and document extraction",
-      "RAG pipeline for context-aware responses from uploaded documents",
-      "OCR processing with Tesseract and PyMuPDF",
-      "FastAPI services, database persistence, and conversation history",
+      "Conversational healthcare assistant",
+      "Medical report analysis and document extraction",
+      "Medication interaction and safety analysis",
+      "BMI utility and persistent conversation workspace",
     ],
     stack: ["React", "TypeScript", "FastAPI", "LangChain", "PostgreSQL", "Groq API", "Tesseract OCR", "PyMuPDF"],
     accent: "lavender",
@@ -53,21 +53,21 @@ export const featuredProjects: FeaturedProject[] = [
   },
   {
     number: "03",
-    title: "AI Learning Companion",
-    category: "LLM · RAG · Semantic Retrieval",
+    title: "BeliefGraph",
+    category: "Agent Systems · Dependency Graphs · Recovery",
     description:
-      "A document-aware learning assistant that retrieves relevant context from uploaded PDFs before generating grounded answers.",
+      "A dependency-aware recovery system for AI-agent workflows. It models how beliefs, conclusions, plans, and actions depend on one another, so changed assumptions can trigger targeted recovery instead of a full restart.",
     built: [
-      "PDF ingestion, document chunking, and embedding generation",
-      "ChromaDB vector storage and semantic similarity search",
-      "Sentence Transformers embeddings",
-      "Groq LLM response generation grounded in retrieved content",
+      "Interactive dependency graph for agent workflow state",
+      "Downstream impact analysis when assumptions change",
+      "Selective invalidation and recovery of affected nodes",
+      "Execution replay and graph-session inspection",
     ],
-    stack: ["Python", "LangChain", "ChromaDB", "Sentence Transformers", "Groq API", "Streamlit"],
-    accent: "sage",
-    image: learningCompanionImage,
-    github: "https://github.com/Simi268/ai-learning-companion-rag",
-    live: "https://ai-learning-companion-rag-bgbu6sdwaaixj59evf7t2u.streamlit.app/",
+    stack: ["Python", "FastAPI", "Pydantic", "PostgreSQL", "Docker", "Pytest", "React", "TypeScript"],
+    accent: "coral",
+    image: beliefgraphImage,
+    github: "https://github.com/Simi268/belief-graph",
+    live: "https://beliefgraph-frontend.onrender.com/",
   },
 ];
 
@@ -77,16 +77,33 @@ export const featuredProjects: FeaturedProject[] = [
 
 export const moreProjects = [
   {
+    title: "AI Learning Companion",
+    category: "Generative AI · Hybrid RAG · Semantic Memory",
+    description:
+      "A document-aware learning assistant combining PDF retrieval, semantic memory, vector search, and conversational AI to provide contextual answers grounded in uploaded study material.",
+    stack: ["Python", "Streamlit", "LangChain", "ChromaDB", "Sentence Transformers", "Groq API", "PyPDF"],
+    github: "https://github.com/Simi268/ai-learning-companion-rag",
+  },
+
+  {
     title: "AI News Classifier",
     category: "NLP · Transformer Classification",
     description:
       "A BERT-based news classification application that predicts news categories from text, with preprocessing, tokenization, inference, and a deployed interactive demo.",
     stack: ["Python", "PyTorch", "BERT", "Hugging Face Transformers", "Streamlit"],
     github: "https://github.com/Simi268/News-classifier",
-    live: "https://huggingface.co/spaces/Simi26/news-classifier-app",
   },
 
   {
+    title: "TalentIQ",
+    category: "AI Recruitment · Resume Intelligence · Candidate Matching",
+    description:
+      "An AI-assisted recruitment platform that evaluates resumes against job descriptions using semantic relevance, skill matching, experience analysis, and evidence-based scoring. It provides explainable candidate evaluations, rankings, and comparison insights.",
+    stack: ["Python", "FastAPI", "React", "TypeScript", "LangChain", "Groq API", "SQLite"],
+    github: "https://github.com/Simi268/TalentIQ",
+  },
+
+{
     title: "Next Word Prediction",
     category: "Deep Learning · NLP",
     description:
@@ -113,7 +130,7 @@ export const moreProjects = [
       "Streamlit",
     ],
     github:
-      "https://github.com/Simi268/Movie-sentiment-analyzer",
+      "https://github.com/Simi268/Movie-sentiment-analyzer-",
   },
 
   {
@@ -171,23 +188,6 @@ export const moreProjects = [
     ],
     github:
       "https://github.com/Simi268/heart-disease-prediction",
-  },
-
-
-
-  {
-    title: "Bitcoin Sentiment Trader Analysis",
-    category: "Data Analysis",
-    description:
-      "A data analysis project exploring relationships between Bitcoin market behaviour, trader activity, and sentiment data.",
-    stack: [
-      "Python",
-      "Pandas",
-      "Data Analysis",
-      "Visualization",
-    ],
-    github:
-      "https://github.com/Simi268/bitcoin-sentiment-trader-analysis",
   },
 ];
 
